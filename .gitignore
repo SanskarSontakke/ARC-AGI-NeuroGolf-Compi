@@ -1,1 +1,44 @@
+__pycache__/
+agents/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git
+.mypy_cache
+.pytest_cache
+.hypothesis
+
+# Outputs and generated files
+output*/
+external_outputs/
+temp*/
+data_candidates/
+data_sample/
+*.onnx
+submission*.zip
+
+# Large data
+data_competition/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 .env

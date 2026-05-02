@@ -1,1372 +1,0 @@
-
-pytorch
-2.11.0+cpu:π°
-·
-input
-layers.0.weightconv2dnode_Conv_274"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jj
-	namespace]: synthesizer.NeuroGolfNet/layers.0: torch.nn.modules.conv.Conv2d/conv2d: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J¨
-pkg.torch.onnx.fx_nodeë%conv2d : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%x, %p_layers_0_weight, None, [1, 1], [1, 1]), kwargs = {})J8
-pkg.torch.onnx.name_scopes['', 'layers.0', 'conv2d']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-†
-input
-conv2dmaximumnode_maximum"MaxJE
-	namespace8: synthesizer.NeuroGolfNet/maximum: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jå
-pkg.torch.onnx.fx_noder%maximum : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%x, %conv2d), kwargs = {})J-
-pkg.torch.onnx.name_scopes['', 'maximum']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-Ò
-maximum
-layers.0.weightconv2d_1node_Conv_275"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jl
-	namespace_: synthesizer.NeuroGolfNet/layers.1: torch.nn.modules.conv.Conv2d/conv2d_1: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J¥
-pkg.torch.onnx.fx_nodeô%conv2d_1 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum, %p_layers_1_weight, None, [1, 1], [1, 1]), kwargs = {})J:
-pkg.torch.onnx.name_scopes['', 'layers.1', 'conv2d_1']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-∂
-maximum
-conv2d_1	maximum_1node_maximum_1"MaxJG
-	namespace:: synthesizer.NeuroGolfNet/maximum_1: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jñ
-pkg.torch.onnx.fx_node|%maximum_1 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum, %conv2d_1), kwargs = {})J/
-pkg.torch.onnx.name_scopes['', 'maximum_1']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-ı
-	maximum_1
-layers.0.weightconv2d_2node_Conv_276"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jl
-	namespace_: synthesizer.NeuroGolfNet/layers.2: torch.nn.modules.conv.Conv2d/conv2d_2: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∂
-pkg.torch.onnx.fx_nodeõ%conv2d_2 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_1, %p_layers_2_weight, None, [1, 1], [1, 1]), kwargs = {})J:
-pkg.torch.onnx.name_scopes['', 'layers.2', 'conv2d_2']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-∫
-	maximum_1
-conv2d_2	maximum_2node_maximum_2"MaxJG
-	namespace:: synthesizer.NeuroGolfNet/maximum_2: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jò
-pkg.torch.onnx.fx_node~%maximum_2 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_1, %conv2d_2), kwargs = {})J/
-pkg.torch.onnx.name_scopes['', 'maximum_2']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-ı
-	maximum_2
-layers.0.weightconv2d_3node_Conv_277"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jl
-	namespace_: synthesizer.NeuroGolfNet/layers.3: torch.nn.modules.conv.Conv2d/conv2d_3: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∂
-pkg.torch.onnx.fx_nodeõ%conv2d_3 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_2, %p_layers_3_weight, None, [1, 1], [1, 1]), kwargs = {})J:
-pkg.torch.onnx.name_scopes['', 'layers.3', 'conv2d_3']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-∫
-	maximum_2
-conv2d_3	maximum_3node_maximum_3"MaxJG
-	namespace:: synthesizer.NeuroGolfNet/maximum_3: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jò
-pkg.torch.onnx.fx_node~%maximum_3 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_2, %conv2d_3), kwargs = {})J/
-pkg.torch.onnx.name_scopes['', 'maximum_3']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-ı
-	maximum_3
-layers.0.weightconv2d_4node_Conv_278"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jl
-	namespace_: synthesizer.NeuroGolfNet/layers.4: torch.nn.modules.conv.Conv2d/conv2d_4: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∂
-pkg.torch.onnx.fx_nodeõ%conv2d_4 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_3, %p_layers_4_weight, None, [1, 1], [1, 1]), kwargs = {})J:
-pkg.torch.onnx.name_scopes['', 'layers.4', 'conv2d_4']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-∫
-	maximum_3
-conv2d_4	maximum_4node_maximum_4"MaxJG
-	namespace:: synthesizer.NeuroGolfNet/maximum_4: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jò
-pkg.torch.onnx.fx_node~%maximum_4 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_3, %conv2d_4), kwargs = {})J/
-pkg.torch.onnx.name_scopes['', 'maximum_4']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-ı
-	maximum_4
-layers.0.weightconv2d_5node_Conv_279"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jl
-	namespace_: synthesizer.NeuroGolfNet/layers.5: torch.nn.modules.conv.Conv2d/conv2d_5: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∂
-pkg.torch.onnx.fx_nodeõ%conv2d_5 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_4, %p_layers_5_weight, None, [1, 1], [1, 1]), kwargs = {})J:
-pkg.torch.onnx.name_scopes['', 'layers.5', 'conv2d_5']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-∫
-	maximum_4
-conv2d_5	maximum_5node_maximum_5"MaxJG
-	namespace:: synthesizer.NeuroGolfNet/maximum_5: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jò
-pkg.torch.onnx.fx_node~%maximum_5 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_4, %conv2d_5), kwargs = {})J/
-pkg.torch.onnx.name_scopes['', 'maximum_5']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-ı
-	maximum_5
-layers.0.weightconv2d_6node_Conv_280"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jl
-	namespace_: synthesizer.NeuroGolfNet/layers.6: torch.nn.modules.conv.Conv2d/conv2d_6: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∂
-pkg.torch.onnx.fx_nodeõ%conv2d_6 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_5, %p_layers_6_weight, None, [1, 1], [1, 1]), kwargs = {})J:
-pkg.torch.onnx.name_scopes['', 'layers.6', 'conv2d_6']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-∫
-	maximum_5
-conv2d_6	maximum_6node_maximum_6"MaxJG
-	namespace:: synthesizer.NeuroGolfNet/maximum_6: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jò
-pkg.torch.onnx.fx_node~%maximum_6 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_5, %conv2d_6), kwargs = {})J/
-pkg.torch.onnx.name_scopes['', 'maximum_6']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-ı
-	maximum_6
-layers.0.weightconv2d_7node_Conv_281"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jl
-	namespace_: synthesizer.NeuroGolfNet/layers.7: torch.nn.modules.conv.Conv2d/conv2d_7: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∂
-pkg.torch.onnx.fx_nodeõ%conv2d_7 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_6, %p_layers_7_weight, None, [1, 1], [1, 1]), kwargs = {})J:
-pkg.torch.onnx.name_scopes['', 'layers.7', 'conv2d_7']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-∫
-	maximum_6
-conv2d_7	maximum_7node_maximum_7"MaxJG
-	namespace:: synthesizer.NeuroGolfNet/maximum_7: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jò
-pkg.torch.onnx.fx_node~%maximum_7 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_6, %conv2d_7), kwargs = {})J/
-pkg.torch.onnx.name_scopes['', 'maximum_7']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-ı
-	maximum_7
-layers.0.weightconv2d_8node_Conv_282"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jl
-	namespace_: synthesizer.NeuroGolfNet/layers.8: torch.nn.modules.conv.Conv2d/conv2d_8: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∂
-pkg.torch.onnx.fx_nodeõ%conv2d_8 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_7, %p_layers_8_weight, None, [1, 1], [1, 1]), kwargs = {})J:
-pkg.torch.onnx.name_scopes['', 'layers.8', 'conv2d_8']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-∫
-	maximum_7
-conv2d_8	maximum_8node_maximum_8"MaxJG
-	namespace:: synthesizer.NeuroGolfNet/maximum_8: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jò
-pkg.torch.onnx.fx_node~%maximum_8 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_7, %conv2d_8), kwargs = {})J/
-pkg.torch.onnx.name_scopes['', 'maximum_8']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-ı
-	maximum_8
-layers.0.weightconv2d_9node_Conv_283"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jl
-	namespace_: synthesizer.NeuroGolfNet/layers.9: torch.nn.modules.conv.Conv2d/conv2d_9: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∂
-pkg.torch.onnx.fx_nodeõ%conv2d_9 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_8, %p_layers_9_weight, None, [1, 1], [1, 1]), kwargs = {})J:
-pkg.torch.onnx.name_scopes['', 'layers.9', 'conv2d_9']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-∫
-	maximum_8
-conv2d_9	maximum_9node_maximum_9"MaxJG
-	namespace:: synthesizer.NeuroGolfNet/maximum_9: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jò
-pkg.torch.onnx.fx_node~%maximum_9 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_8, %conv2d_9), kwargs = {})J/
-pkg.torch.onnx.name_scopes['', 'maximum_9']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-¸
-	maximum_9
-layers.0.weight	conv2d_10node_Conv_284"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.10: torch.nn.modules.conv.Conv2d/conv2d_10: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']J∏
-pkg.torch.onnx.fx_nodeù%conv2d_10 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_9, %p_layers_10_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.10', 'conv2d_10']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-¬
-	maximum_9
-	conv2d_10
-maximum_10node_maximum_10"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_10: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jõ
-pkg.torch.onnx.fx_nodeÄ%maximum_10 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_9, %conv2d_10), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_10']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_10
-layers.0.weight	conv2d_11node_Conv_285"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.11: torch.nn.modules.conv.Conv2d/conv2d_11: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_11 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_10, %p_layers_11_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.11', 'conv2d_11']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_10
-	conv2d_11
-maximum_11node_maximum_11"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_11: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_11 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_10, %conv2d_11), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_11']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_11
-layers.0.weight	conv2d_12node_Conv_286"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.12: torch.nn.modules.conv.Conv2d/conv2d_12: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_12 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_11, %p_layers_12_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.12', 'conv2d_12']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_11
-	conv2d_12
-maximum_12node_maximum_12"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_12: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_12 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_11, %conv2d_12), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_12']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_12
-layers.0.weight	conv2d_13node_Conv_287"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.13: torch.nn.modules.conv.Conv2d/conv2d_13: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_13 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_12, %p_layers_13_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.13', 'conv2d_13']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_12
-	conv2d_13
-maximum_13node_maximum_13"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_13: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_13 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_12, %conv2d_13), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_13']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_13
-layers.0.weight	conv2d_14node_Conv_288"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.14: torch.nn.modules.conv.Conv2d/conv2d_14: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_14 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_13, %p_layers_14_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.14', 'conv2d_14']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_13
-	conv2d_14
-maximum_14node_maximum_14"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_14: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_14 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_13, %conv2d_14), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_14']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_14
-layers.0.weight	conv2d_15node_Conv_289"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.15: torch.nn.modules.conv.Conv2d/conv2d_15: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_15 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_14, %p_layers_15_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.15', 'conv2d_15']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_14
-	conv2d_15
-maximum_15node_maximum_15"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_15: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_15 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_14, %conv2d_15), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_15']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_15
-layers.0.weight	conv2d_16node_Conv_290"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.16: torch.nn.modules.conv.Conv2d/conv2d_16: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_16 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_15, %p_layers_16_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.16', 'conv2d_16']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_15
-	conv2d_16
-maximum_16node_maximum_16"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_16: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_16 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_15, %conv2d_16), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_16']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_16
-layers.0.weight	conv2d_17node_Conv_291"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.17: torch.nn.modules.conv.Conv2d/conv2d_17: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_17 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_16, %p_layers_17_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.17', 'conv2d_17']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_16
-	conv2d_17
-maximum_17node_maximum_17"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_17: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_17 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_16, %conv2d_17), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_17']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_17
-layers.0.weight	conv2d_18node_Conv_292"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.18: torch.nn.modules.conv.Conv2d/conv2d_18: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_18 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_17, %p_layers_18_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.18', 'conv2d_18']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_17
-	conv2d_18
-maximum_18node_maximum_18"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_18: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_18 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_17, %conv2d_18), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_18']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_18
-layers.0.weight	conv2d_19node_Conv_293"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.19: torch.nn.modules.conv.Conv2d/conv2d_19: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_19 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_18, %p_layers_19_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.19', 'conv2d_19']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_18
-	conv2d_19
-maximum_19node_maximum_19"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_19: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_19 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_18, %conv2d_19), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_19']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_19
-layers.0.weight	conv2d_20node_Conv_294"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.20: torch.nn.modules.conv.Conv2d/conv2d_20: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_20 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_19, %p_layers_20_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.20', 'conv2d_20']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_19
-	conv2d_20
-maximum_20node_maximum_20"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_20: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_20 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_19, %conv2d_20), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_20']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_20
-layers.0.weight	conv2d_21node_Conv_295"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.21: torch.nn.modules.conv.Conv2d/conv2d_21: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_21 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_20, %p_layers_21_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.21', 'conv2d_21']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_20
-	conv2d_21
-maximum_21node_maximum_21"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_21: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_21 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_20, %conv2d_21), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_21']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_21
-layers.0.weight	conv2d_22node_Conv_296"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.22: torch.nn.modules.conv.Conv2d/conv2d_22: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_22 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_21, %p_layers_22_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.22', 'conv2d_22']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_21
-	conv2d_22
-maximum_22node_maximum_22"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_22: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_22 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_21, %conv2d_22), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_22']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_22
-layers.0.weight	conv2d_23node_Conv_297"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.23: torch.nn.modules.conv.Conv2d/conv2d_23: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_23 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_22, %p_layers_23_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.23', 'conv2d_23']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_22
-	conv2d_23
-maximum_23node_maximum_23"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_23: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_23 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_22, %conv2d_23), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_23']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_23
-layers.0.weight	conv2d_24node_Conv_298"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.24: torch.nn.modules.conv.Conv2d/conv2d_24: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_24 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_23, %p_layers_24_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.24', 'conv2d_24']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_23
-	conv2d_24
-maximum_24node_maximum_24"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_24: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_24 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_23, %conv2d_24), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_24']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_24
-layers.0.weight	conv2d_25node_Conv_299"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.25: torch.nn.modules.conv.Conv2d/conv2d_25: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_25 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_24, %p_layers_25_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.25', 'conv2d_25']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_24
-	conv2d_25
-maximum_25node_maximum_25"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_25: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_25 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_24, %conv2d_25), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_25']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_25
-layers.0.weight	conv2d_26node_Conv_300"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.26: torch.nn.modules.conv.Conv2d/conv2d_26: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_26 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_25, %p_layers_26_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.26', 'conv2d_26']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_25
-	conv2d_26
-maximum_26node_maximum_26"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_26: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_26 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_25, %conv2d_26), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_26']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_26
-layers.0.weight	conv2d_27node_Conv_301"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.27: torch.nn.modules.conv.Conv2d/conv2d_27: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_27 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_26, %p_layers_27_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.27', 'conv2d_27']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_26
-	conv2d_27
-maximum_27node_maximum_27"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_27: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_27 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_26, %conv2d_27), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_27']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_27
-layers.0.weight	conv2d_28node_Conv_302"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.28: torch.nn.modules.conv.Conv2d/conv2d_28: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_28 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_27, %p_layers_28_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.28', 'conv2d_28']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_27
-	conv2d_28
-maximum_28node_maximum_28"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_28: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_28 : [num_users=3] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_27, %conv2d_28), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_28']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-˛
-
-maximum_28
-layers.0.weight	conv2d_29node_Conv_303"Conv*
-group†*
-pads@@@@†*
-auto_pad"NOTSET†*
-strides@@†*
-	dilations@@†Jn
-	namespacea: synthesizer.NeuroGolfNet/layers.29: torch.nn.modules.conv.Conv2d/conv2d_29: aten.conv2d.defaultJ?
-!pkg.onnxscript.rewriter.rule_nameRemoveOptionalBiasFromConvJu
-pkg.torch.onnx.class_hierarchyS['synthesizer.NeuroGolfNet', 'torch.nn.modules.conv.Conv2d', 'aten.conv2d.default']Jπ
-pkg.torch.onnx.fx_nodeû%conv2d_29 : [num_users=1] = call_function[target=torch.ops.aten.conv2d.default](args = (%maximum_28, %p_layers_29_weight, None, [1, 1], [1, 1]), kwargs = {})J<
-pkg.torch.onnx.name_scopes['', 'layers.29', 'conv2d_29']Jæ
-pkg.torch.onnx.stack_traceüFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 173, in forward
-    shifted = layer(x)
-  File "/home/sanskarsontakke/.local/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
-    return self._conv_forward(input, self.weight, self.bias)
-ƒ
-
-maximum_28
-	conv2d_29
-maximum_29node_maximum_29"MaxJH
-	namespace;: synthesizer.NeuroGolfNet/maximum_29: aten.maximum.defaultJV
-pkg.torch.onnx.class_hierarchy4['synthesizer.NeuroGolfNet', 'aten.maximum.default']Jú
-pkg.torch.onnx.fx_nodeÅ%maximum_29 : [num_users=1] = call_function[target=torch.ops.aten.maximum.default](args = (%maximum_28, %conv2d_29), kwargs = {})J0
-pkg.torch.onnx.name_scopes['', 'maximum_29']Jï
-pkg.torch.onnx.stack_tracewFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 183, in forward
-    x = torch.max(x, shifted)
-ü
-
-maximum_29
-maximum_29_min
-maximum_29_maxoutputnode_Clip_304"ClipJ@
-	namespace3: synthesizer.NeuroGolfNet/clamp: aten.clamp.TensorJ5
-!pkg.onnxscript.rewriter.rule_nameFuseMaxMinToClipJS
-pkg.torch.onnx.class_hierarchy1['synthesizer.NeuroGolfNet', 'aten.clamp.Tensor']Jæ
-pkg.torch.onnx.fx_node£%clamp : [num_users=1] = call_function[target=torch.ops.aten.clamp.Tensor](args = (%maximum_29, %scalar_tensor_default_30, %scalar_tensor_default_31), kwargs = {})J+
-pkg.torch.onnx.name_scopes['', 'clamp']Jó
-pkg.torch.onnx.stack_traceyFile "/home/sanskarsontakke/ARC-AGI NeuroGolf Compi/synthesizer.py", line 184, in forward
-    return torch.clamp(x, 0, 1)
-main_graph*Z
-
-Blayers.0.weightj
-location3906de3d.onnx.dataj
-offset0j
-length3600p*Bmaximum_29_minJ    *Bmaximum_29_maxJ  Ä?Z≈
-input
-
-
-
-
-
-"=
-/pkg.torch.export.graph_signature.InputSpec.kind
-USER_INPUT"=
-5pkg.torch.export.graph_signature.InputSpec.persistentNone"&
-!pkg.torch.onnx.original_node_namexbL
-output
-
-
-
-
-
-"*
-!pkg.torch.onnx.original_node_nameclampjﬁ
-layers.0.weight
-
-
-
-
-
-
-"<
-/pkg.torch.export.graph_signature.InputSpec.kind	PARAMETER"=
-5pkg.torch.export.graph_signature.InputSpec.persistentNone"6
-!pkg.torch.onnx.original_node_namep_layers_0_weightj
-maximum_29_min
- j
-maximum_29_max
- j 
-conv2d
-
-
-
-
-
-j!
-maximum
-
-
-
-
-
-j"
-conv2d_1
-
-
-
-
-
-j#
-	maximum_1
-
-
-
-
-
-j"
-conv2d_2
-
-
-
-
-
-j#
-	maximum_2
-
-
-
-
-
-j"
-conv2d_3
-
-
-
-
-
-j#
-	maximum_3
-
-
-
-
-
-j"
-conv2d_4
-
-
-
-
-
-j#
-	maximum_4
-
-
-
-
-
-j"
-conv2d_5
-
-
-
-
-
-j#
-	maximum_5
-
-
-
-
-
-j"
-conv2d_6
-
-
-
-
-
-j#
-	maximum_6
-
-
-
-
-
-j"
-conv2d_7
-
-
-
-
-
-j#
-	maximum_7
-
-
-
-
-
-j"
-conv2d_8
-
-
-
-
-
-j#
-	maximum_8
-
-
-
-
-
-j"
-conv2d_9
-
-
-
-
-
-j#
-	maximum_9
-
-
-
-
-
-j#
-	conv2d_10
-
-
-
-
-
-j$
-
-maximum_10
-
-
-
-
-
-j#
-	conv2d_11
-
-
-
-
-
-j$
-
-maximum_11
-
-
-
-
-
-j#
-	conv2d_12
-
-
-
-
-
-j$
-
-maximum_12
-
-
-
-
-
-j#
-	conv2d_13
-
-
-
-
-
-j$
-
-maximum_13
-
-
-
-
-
-j#
-	conv2d_14
-
-
-
-
-
-j$
-
-maximum_14
-
-
-
-
-
-j#
-	conv2d_15
-
-
-
-
-
-j$
-
-maximum_15
-
-
-
-
-
-j#
-	conv2d_16
-
-
-
-
-
-j$
-
-maximum_16
-
-
-
-
-
-j#
-	conv2d_17
-
-
-
-
-
-j$
-
-maximum_17
-
-
-
-
-
-j#
-	conv2d_18
-
-
-
-
-
-j$
-
-maximum_18
-
-
-
-
-
-j#
-	conv2d_19
-
-
-
-
-
-j$
-
-maximum_19
-
-
-
-
-
-j#
-	conv2d_20
-
-
-
-
-
-j$
-
-maximum_20
-
-
-
-
-
-j#
-	conv2d_21
-
-
-
-
-
-j$
-
-maximum_21
-
-
-
-
-
-j#
-	conv2d_22
-
-
-
-
-
-j$
-
-maximum_22
-
-
-
-
-
-j#
-	conv2d_23
-
-
-
-
-
-j$
-
-maximum_23
-
-
-
-
-
-j#
-	conv2d_24
-
-
-
-
-
-j$
-
-maximum_24
-
-
-
-
-
-j#
-	conv2d_25
-
-
-
-
-
-j$
-
-maximum_25
-
-
-
-
-
-j#
-	conv2d_26
-
-
-
-
-
-j$
-
-maximum_26
-
-
-
-
-
-j#
-	conv2d_27
-
-
-
-
-
-j$
-
-maximum_27
-
-
-
-
-
-j#
-	conv2d_28
-
-
-
-
-
-j$
-
-maximum_28
-
-
-
-
-
-j#
-	conv2d_29
-
-
-
-
-
-j$
-
-maximum_29
-
-
-
-
-
-ÇÁ
-0pkg.torch.export.ExportedProgram.graph_signature≤
-# inputs
-p_layers_0_weight: PARAMETER target='layers.0.weight'
-p_layers_1_weight: PARAMETER target='layers.1.weight'
-p_layers_2_weight: PARAMETER target='layers.2.weight'
-p_layers_3_weight: PARAMETER target='layers.3.weight'
-p_layers_4_weight: PARAMETER target='layers.4.weight'
-p_layers_5_weight: PARAMETER target='layers.5.weight'
-p_layers_6_weight: PARAMETER target='layers.6.weight'
-p_layers_7_weight: PARAMETER target='layers.7.weight'
-p_layers_8_weight: PARAMETER target='layers.8.weight'
-p_layers_9_weight: PARAMETER target='layers.9.weight'
-p_layers_10_weight: PARAMETER target='layers.10.weight'
-p_layers_11_weight: PARAMETER target='layers.11.weight'
-p_layers_12_weight: PARAMETER target='layers.12.weight'
-p_layers_13_weight: PARAMETER target='layers.13.weight'
-p_layers_14_weight: PARAMETER target='layers.14.weight'
-p_layers_15_weight: PARAMETER target='layers.15.weight'
-p_layers_16_weight: PARAMETER target='layers.16.weight'
-p_layers_17_weight: PARAMETER target='layers.17.weight'
-p_layers_18_weight: PARAMETER target='layers.18.weight'
-p_layers_19_weight: PARAMETER target='layers.19.weight'
-p_layers_20_weight: PARAMETER target='layers.20.weight'
-p_layers_21_weight: PARAMETER target='layers.21.weight'
-p_layers_22_weight: PARAMETER target='layers.22.weight'
-p_layers_23_weight: PARAMETER target='layers.23.weight'
-p_layers_24_weight: PARAMETER target='layers.24.weight'
-p_layers_25_weight: PARAMETER target='layers.25.weight'
-p_layers_26_weight: PARAMETER target='layers.26.weight'
-p_layers_27_weight: PARAMETER target='layers.27.weight'
-p_layers_28_weight: PARAMETER target='layers.28.weight'
-p_layers_29_weight: PARAMETER target='layers.29.weight'
-x: USER_INPUT
-
-# outputs
-clamp: USER_OUTPUT
-Ç8
-2pkg.torch.export.ExportedProgram.range_constraints{}B
- 

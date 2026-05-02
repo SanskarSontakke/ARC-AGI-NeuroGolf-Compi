@@ -1,8 +1,0 @@
-torch
-onnx
-onnxruntime
-onnxscript
-numpy
-rich
-google-genai
-python-dotenv
